@@ -89,14 +89,14 @@ Values are illustrative, ratings and API scores are subjective, and AHP judgment
 
 ## Team
 
-| Role | Member |
-|---|---|
-| Problem & Data | _name_ |
-| AHP | _name_ |
-| TOPSIS | _name_ |
-| Streamlit UI | _name_ |
-| Results & Charts | _name_ |
-| Presentation & Docs | _name_ |
+| Role | Member | ID |
+|---|---|---|
+| Problem & Data | Alaa Abdelhalim Galal Abdelhalim | 57953 |
+| AHP | Mariam Ibrahim Amin Elrefaei | 29686 |
+| TOPSIS | Youmna Mostafa Ismail | 57917 |
+| Streamlit UI | Mariam Luke Faik Hanna | 57940 |
+| Results & Charts | Rokaya Ahmed El Said | 57886 |
+| Presentation & Docs | Dawlat Mohamed Ragab Ramadan | 57957 |
 
 ## Tech Stack
 
