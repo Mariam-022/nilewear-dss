@@ -2,7 +2,7 @@
 
 An interactive Decision Support System built with **Streamlit** and **Plotly** for the DSS course project. It selects the best courier partner for NileWear, an Egyptian online fashion brand, using **AHP** to weight the criteria and **TOPSIS** to rank the couriers.
 
-🔗 **Live app:** <https://your-app-name.streamlit.app/> _(add the link after deploying)_
+🔗 **Live app:** [Open NileWear DSS on Streamlit](https://nilewear-dss.streamlit.app/)
 
 ![Dashboard](screenshots/dashboard.png)
 
